@@ -191,7 +191,7 @@ if (form) {
     formStatus.className = "info";
     formStatus.textContent =
       "Your email application should open with the enquiry prepared. Please send it there; DFRC has not received it yet.";
-    window.location.href = `mailto:info@connectdfrc.uk?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:connectdfrc@gmail.com?subject=${subject}&body=${body}`;
   });
 
   form.querySelectorAll("input, textarea, select").forEach((field) => {
