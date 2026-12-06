@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://challa-2508.github.io/dfrc/sitemap.xml
